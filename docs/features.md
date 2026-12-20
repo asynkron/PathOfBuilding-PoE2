@@ -16,6 +16,7 @@ Planning and calculations run locally. Importing an account character, sharing t
 
 These are player goals. A feature can span several tabs, and a single tab can serve several goals.
 Use the source links to trace each feature. See the [codebase rundown](rundown.md) for the file layout.
+The [vertical slice migration plan](slices.md) maps these features to proposed owners and describes how to move one action at a time.
 
 ## Manage and share builds
 
