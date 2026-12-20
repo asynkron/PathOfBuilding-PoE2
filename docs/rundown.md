@@ -1,5 +1,7 @@
 # Path of Building Community Fork Codebase Rundown
 
+Start with the [feature map](features.md) to trace player goals across the editor, calculations and saved builds.
+
 ## Layout
 * ### Assets
     * **game_ui_small.png**
